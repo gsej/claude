@@ -1,6 +1,6 @@
 {
   "theme": "dark",
-  "model": "claude-sonnet-4-6",
+  "model": "opus",
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/scripts/statusline.sh"
