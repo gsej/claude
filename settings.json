@@ -12,8 +12,6 @@
     ]
   },
   "autoUpdatesChannel": "latest",
-  "allowedMcpServers": [    
-  ],
   "companyAnnouncements": [
     "Welcome to Claude managed by gsej!"
   ],
