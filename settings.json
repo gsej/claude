@@ -18,6 +18,18 @@
   "env": {
     "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY": "1"
   },
+  "permissions": {
+    "ask": [
+      "Bash(ssh *)",
+      "Bash(scp *)",
+      "Bash(sftp *)",
+      "Bash(rsync *)",
+      "Bash(ansible *)",
+      "Bash(ansible-playbook *)",
+      "Bash(secret-tool *)",
+      "Bash(keepassxc-cli *)"
+    ]
+  },
   "hooks": {
     "SessionStart": [
       {
